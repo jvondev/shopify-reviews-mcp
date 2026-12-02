@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "shopify-reviews-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "shopify-reviews-mcp"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}

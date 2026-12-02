@@ -1,7 +1,8 @@
 {
   "name": "shopify-reviews-mcp",
   "version": "1.0.0",
-  "description": "MCP server for extracting Shopify product and app reviews across Judge.me, Loox, Yotpo, Okendo, and Stamped.io via Apify.",
+  "mcpName": "io.github.jvondev/shopify-reviews-mcp",
+  "description": "MCP server for Shopify reviews across Judge.me, Loox, Yotpo, Okendo, and Stamped.io via Apify.",
   "type": "module",
   "main": "cli.js",
   "bin": {

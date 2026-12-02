@@ -1,6 +1,6 @@
 # shopify-reviews-mcp
 
-MCP server for extracting Shopify product and app reviews across Judge.me, Loox, Yotpo, Okendo, and Stamped.io via Apify.
+MCP server for Shopify reviews across Judge.me, Loox, Yotpo, Okendo, and Stamped.io via Apify.
 
 - Actor page & pricing: [jvon/shopify-reviews-scraper](https://apify.com/jvon/shopify-reviews-scraper)
 - Transport: Apify Standby HTTP with async run fallback

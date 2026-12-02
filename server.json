@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jvondev/shopify-reviews-mcp",
+  "title": "Shopify Reviews: Judge.me, Loox, Yotpo, Okendo & Stamped.io",
+  "description": "MCP server for Shopify reviews across Judge.me, Loox, Yotpo, Okendo, and Stamped.io via Apify.",
+  "repository": {
+    "url": "https://github.com/jvondev/shopify-reviews-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "shopify-reviews-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token from Console -> Settings -> Integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jvon--shopify-reviews-scraper.apify.actor/mcp"
+    }
+  ]
+}
